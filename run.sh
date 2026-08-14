@@ -12,7 +12,7 @@ if [[ -t 1 ]]; then
     printf '\033]0;%s\007' "$SCRIPT_NAME"
 fi
 
-SAVED_DIR="/tumble-storage/tumble-script/_saved/deepseek-google-tech"
+SAVED_DIR="/OS-keep/tumble-script/_saved/deepseek-google-tech"
 README_FILE="$SAVED_DIR/README.md"
 KEY_FILE="$SAVED_DIR/gemini-api-key.env"
 

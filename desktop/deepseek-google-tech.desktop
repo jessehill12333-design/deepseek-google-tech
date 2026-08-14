@@ -2,8 +2,8 @@
 Type=Application
 Name=DeepSeek→Google Tech
 Comment=Hand off an unresolved issue from DeepSeek to Google Gemini
-Exec=/tumble-storage/tumble-script/deepseek-google-tech/run.sh
-Path=/tumble-storage/tumble-script
+Exec=/OS-keep/tumble-script/deepseek-google-tech/run.sh
+Path=/OS-keep/tumble-script
 Icon=utilities-terminal
 Categories=Development;
 Terminal=true
